@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SmsInjector.MainPage"
+             BackgroundColor="#121212">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
+            <Label Text="SMS ULTIMATE BYPASS" FontSize="28" TextColor="Red" HorizontalOptions="Center" FontAttributes="Bold" />
+
+            <Frame BackgroundColor="#1E1E1E" BorderColor="Red" Padding="10">
+                <VerticalStackLayout Spacing="15">
+                    <Entry x:Name="txtSender" Placeholder="Sender (e.g. Bkash)" TextColor="White" PlaceholderColor="Gray" />
+                    <Editor x:Name="txtMessage" Placeholder="OTP Message Body" HeightRequest="120" TextColor="White" BackgroundColor="#222" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button x:Name="btnInject" Text="FORCE INJECT (ROOT)" Clicked="OnInjectClicked" 
+                    BackgroundColor="Red" TextColor="White" FontAttributes="Bold" HeightRequest="60" />
+
+            <Label x:Name="lblStatus" Text="System Ready" HorizontalOptions="Center" TextColor="Yellow" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
